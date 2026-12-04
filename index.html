@@ -247,7 +247,7 @@
 
             <!-- Filter Buttons -->
             <div class="flex flex-wrap items-center justify-center gap-2 sm:gap-3 mb-10" id="gallery-filters">
-                <button onclick="filterGallery('all')" data-filter="all" class="filter-btn bg-emerald-50 text-tathin-dark hover:bg-emerald-100 font-semibold px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
+                <button onclick="filterGallery('all')" data-filter="all" class="filter-btn active bg-tathin-dark text-tathin-yellow font-bold px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm shadow-sm transition">
                     ทั้งหมด (ทุกหมวด)
                 </button>
                 <button onclick="filterGallery('sticker-custom')" data-filter="sticker-custom" class="filter-btn bg-emerald-50 text-tathin-dark hover:bg-emerald-100 font-semibold px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
@@ -259,7 +259,7 @@
                 <button onclick="filterGallery('business-card')" data-filter="business-card" class="filter-btn bg-emerald-50 text-tathin-dark hover:bg-emerald-100 font-semibold px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
                     3. นามบัตร
                 </button>
-                <button onclick="filterGallery('brochure-card')" data-filter="brochure-card" class="filter-btn active bg-tathin-dark text-tathin-yellow font-bold px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm shadow-sm transition">
+                <button onclick="filterGallery('brochure-card')" data-filter="brochure-card" class="filter-btn bg-emerald-50 text-tathin-dark hover:bg-emerald-100 font-semibold px-4 sm:px-5 py-2.5 rounded-xl text-xs sm:text-sm transition">
                     4. โบชัวร์ การ์ด &amp; สื่อสิ่งพิมพ์
                 </button>
             </div>
@@ -427,18 +427,18 @@
     <div id="imageModal" class="fixed inset-0 z-50 bg-black/80 backdrop-blur-sm flex items-center justify-center p-4 hidden" onclick="closeModal()">
         <div class="bg-white rounded-3xl max-w-2xl w-full overflow-hidden shadow-2xl border-2 border-tathin-yellow" onclick="event.stopPropagation()">
             <div class="relative bg-gray-100">
-                <img id="modalImg" src="" alt="ตัวอย่างงานพิมพ์" class="w-full max-h-[65vh] object-contain mx-auto">
+                <img id="modalImg" src="https://raw.githubusercontent.com/tathikrub/tathinprint/main/pic/20261204_140056_pp014.jpg" alt="ตัวอย่างงานพิมพ์" class="w-full max-h-[65vh] object-contain mx-auto">
                 <button onclick="closeModal()" class="absolute top-3 right-3 w-10 h-10 bg-tathin-dark/80 hover:bg-tathin-dark text-white rounded-full flex items-center justify-center text-lg transition">
                     <i class="fa-solid fa-xmark"></i>
                 </button>
             </div>
             <div class="p-6 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
                 <div>
-                    <span id="modalBadge" class="text-xs font-bold text-tathin-green bg-emerald-100 px-3 py-1 rounded-full"></span>
-                    <h3 id="modalTitle" class="text-xl font-bold text-tathin-dark mt-2"></h3>
-                    <p id="modalDesc" class="text-sm text-gray-600 mt-1"></p>
+                    <span id="modalBadge" class="text-xs font-bold text-tathin-green bg-emerald-100 px-3 py-1 rounded-full">2. สติกเกอร์ฉลาก (แบบสำเร็จรูป)</span>
+                    <h3 id="modalTitle" class="text-xl font-bold text-tathin-dark mt-2">สติกเกอร์ไดคัทกันน้ำ (แบบสำเร็จรูป)</h3>
+                    <p id="modalDesc" class="text-sm text-gray-600 mt-1">สติกเกอร์ข้อความสำเร็จรูป เช่น Handmade, Thank You, ระบุรสชาติ กันน้ำพร้อมแปะทันที</p>
                 </div>
-                <a id="modalLineBtn" href="https://lin.ee/2deyskIkX" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-[#06C755] hover:bg-[#05b34c] text-white font-bold px-6 py-3 rounded-xl text-sm flex items-center justify-center gap-2 shrink-0 shadow-md transition">
+                <a id="modalLineBtn" href="https://lin.ee/2deyskIkX?text=%E0%B8%AA%E0%B8%99%E0%B9%83%E0%B8%88%E0%B8%AA%E0%B8%B1%E0%B9%88%E0%B8%87%E0%B8%9E%E0%B8%B4%E0%B8%A1%E0%B8%9E%E0%B9%8C%3A%20%E0%B8%AA%E0%B8%95%E0%B8%B4%E0%B8%81%E0%B9%80%E0%B8%81%E0%B8%AD%E0%B8%A3%E0%B9%8C%E0%B9%84%E0%B8%94%E0%B8%84%E0%B8%B1%E0%B8%97%E0%B8%81%E0%B8%B1%E0%B8%99%E0%B8%99%E0%B9%89%E0%B8%B3%20(%E0%B9%81%E0%B8%9A%E0%B8%9A%E0%B8%AA%E0%B8%B3%E0%B9%80%E0%B8%A3%E0%B9%87%E0%B8%88%E0%B8%A3%E0%B8%B9%E0%B8%9B)" target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto bg-[#06C755] hover:bg-[#05b34c] text-white font-bold px-6 py-3 rounded-xl text-sm flex items-center justify-center gap-2 shrink-0 shadow-md transition">
                     <i class="fa-brands fa-line text-xl"></i>
                     <span>สั่งทำแบบนี้</span>
                 </a>
@@ -520,7 +520,7 @@
                     {
                               "category": "sticker-custom",
                               "categoryLabel": "1. สติกเกอร์ & ฉลากสินค้า",
-                              "title": "สติกเกอร์ไดคัทกันน้ำ (PP / PVC)",
+                              "title": "สติกเกอร์ไดคัทกันน้ำ (PP)",
                               "desc": "ทนน้ำ แช่เย็นได้ 100% เหมาะสำหรับขวดน้ำ เครื่องดื่ม เครื่องสำอาง ไดคัทตามรูปทรงโลโก้",
                               "image": "https://raw.githubusercontent.com/tathikrub/tathinprint/main/pic/20261204_112235_pp001.jpg",
                               "tag": "กันน้ำ 100%"
@@ -588,6 +588,22 @@
                               "desc": "กระดาษอาร์ตการ์ด 260 แกรม พิมพ์คมชัดทุกรายละเอียดตัวอักษร เพิ่มความน่าเชื่อถือ",
                               "image": "https://raw.githubusercontent.com/tathikrub/tathinprint/main/pic/20261204_134557_LINE_ALBUM__261124_5.jpg",
                               "tag": "ใหม่ ตามความต้องการ"
+                    },
+                    {
+                              "category": "sticker-custom",
+                              "categoryLabel": "1. สติกเกอร์ & ฉลากสินค้า",
+                              "title": "สติกเกอร์ไดคัทกันน้ำ (PP)",
+                              "desc": "ทนน้ำ แช่เย็นได้ 100% เหมาะสำหรับขวดน้ำ เครื่องดื่ม เครื่องสำอาง ไดคัทตามรูปทรงโลโก้",
+                              "image": "https://raw.githubusercontent.com/tathikrub/tathinprint/main/pic/20261204_135531_pp011.jpg",
+                              "tag": "มีเอกลักษณ์ โดดเด่น"
+                    },
+                    {
+                              "category": "sticker-ready",
+                              "categoryLabel": "2. สติกเกอร์ฉลาก (แบบสำเร็จรูป)",
+                              "title": "สติกเกอร์ไดคัทกันน้ำ (แบบสำเร็จรูป)",
+                              "desc": "สติกเกอร์ข้อความสำเร็จรูป เช่น Handmade, Thank You, ระบุรสชาติ กันน้ำพร้อมแปะทันที",
+                              "image": "https://raw.githubusercontent.com/tathikrub/tathinprint/main/pic/20261204_140056_pp014.jpg",
+                              "tag": "ใหม่"
                     }
           ]
 };
